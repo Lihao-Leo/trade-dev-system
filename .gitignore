@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE / 系统
+.idea/
+.DS_Store
+
+# 运行时产物（截图、日志、SQLite 本地库）
+data/*
+!data/customs_html/
+data/customs_html/*
+!data/customs_html/.gitkeep
+*.log
+
+# 数据库凭据（含云服务器地址和密码，严禁入库）
+config/db.json
+
+# 敏感凭据：API Key、SMTP 密码、登录 Cookie
+config/.env.json
+config/sessions/
+
+# 前端
+web/node_modules/
+web/dist/
