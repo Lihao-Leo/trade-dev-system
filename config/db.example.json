@@ -1,0 +1,15 @@
+{
+  "_说明": "复制为 db.json 并填入真实值。含数据库密码，绝不提交。driver 可选 mysql / sqlite",
+  "driver": "mysql",
+  "host": "127.0.0.1",
+  "port": 3306,
+  "user": "trade",
+  "password": "本地开发库密码",
+  "database": "trade_dev",
+  "sqlite_path": "data/leads.db",
+  "cloud_host": "云服务器IP",
+  "cloud_port": 3306,
+  "cloud_user": "云端只读/同步账号",
+  "cloud_password": "云端密码",
+  "cloud_database": "trade_dev"
+}

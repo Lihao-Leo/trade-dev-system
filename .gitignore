@@ -1,0 +1,19 @@
+# 环境与密钥（绝不提交）
+config/.env.json
+config/db.json
+config/sessions/
+data/
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 前端
+web/node_modules/
+web/dist/
+
+# 系统
+.DS_Store
+Thumbs.db

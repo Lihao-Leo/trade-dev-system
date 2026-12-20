@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42
+requests>=2.31
+ddgs>=9.0
+dnspython>=2.6
+playwright>=1.44
